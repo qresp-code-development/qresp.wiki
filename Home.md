@@ -2,4 +2,4 @@
 
 # Development 
 
-- [make](make)
+- [Make a new release](Make-a-new-release)
