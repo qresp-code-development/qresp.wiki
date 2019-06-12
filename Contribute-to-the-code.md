@@ -4,7 +4,7 @@
 ```bash
 $ git clone https://github.com/qresp-code-development/qresp.git
 $ cd qresp
-$ pip3 install pre-commit
+$ pip install pre-commit
 $ pre-commit install
 ```
 - Checkout a new `featureX` branch 
