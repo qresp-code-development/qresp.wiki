@@ -24,7 +24,7 @@ $ docker commit -m "comments" -a "NAME" qresp_container_web_1 qrespcontainer/qre
 $ docker login
 $ docker push qrespcontainer/qresp
 ```
-- Upload the new tar file of the new release to [Zenodo](https://zenodo.org/)
+- (Optionally) upload the new tar file of the new release to [Zenodo](https://zenodo.org/)
 - Update the documentation `qresp.org` 
    - (if applicable) update version number in `http://qresp.org/CurationExploration.html`
    - (if applicable) update version number in `http://qresp.org/Download.html`
