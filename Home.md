@@ -1,28 +1,32 @@
 **Welcome to the qresp wiki!**
 
-To release a new version of qresp please adhere to the following steps
+# Make a new release 
 
-a) Create a new branch and send a merge request after development
+To release a new version of Qresp please adhere to the following steps
 
-b) Create a new tag and release as qresp-<version no>. For e.g qresp-1.0, qresp-1.1 etc
-
-c) Upload to Pypi
-  
-  * Update version number in setup.py
-
-  * `python3 setup.py sdist bdist_wheel`
- 
-  * `twine upload dist/*`
-
-d) Upload to Dockerhub
-   * `docker commit -m "comments" -a "NAME" qresp_container_web_1 qrespcontainer/qresp:<version no>`
-   
-   * `docker login`
-   
-   * `docker push qrespcontainer/qresp`
-
-e) Upload to zenodo the tar file 
-
-
- 
- 
+- Checkout a new branch called `vX.Y.Z` from develop
+- Update CHANGELOG.md
+- Update the version number in the file `web/setup.py`
+- Send a pull request `vX.Y.Z` -> `develop`
+- Create a new tag `vX.Y.Z`
+```bash 
+$ git tag v1.0.0 commit-hash
+$ git push --tags
+```
+- Create a new release on GitHub editing the notes so that they match CHANGELOG.md
+- Upload the new release to [Pypi](https://pypi.org/)
+```bash 
+$ cd web
+$ python3 setup.py sdist bdist_wheel
+$ twine upload dist/*
+```
+- Upload the new release to [Dockerhub](https://hub.docker.com/)
+```bash 
+$ docker commit -m "comments" -a "NAME" qresp_container_web_1 qrespcontainer/qresp:X.Y.Z
+$ docker login
+$ docker push qrespcontainer/qresp
+```
+- Upload the new tar file of the new release to [Zenodo](https://zenodo.org/)
+- Update the documentation `qresp.org` 
+   - (if applicable) update version number in `http://qresp.org/CurationExploration.html`
+   - (if applicable) update version number in `http://qresp.org/Download.html`
