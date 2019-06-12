@@ -13,7 +13,7 @@ $ git checkout -b featureX
 ```
 - Add and commit modifications 
 ```bash 
-$ git add `<modified_file>`
+$ git add `modified_file`
 $ pre-commit run 
 $ git commit -m "<message>"
 $ git push
