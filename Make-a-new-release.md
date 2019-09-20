@@ -26,6 +26,7 @@ $ docker-compose build
 $ docker-compose up -d
 $ docker ps -a
 $ docker commit -m "comments" -a "AUTHOR NAMES" qresp_container_web_1 qrespcontainers/qresp:X.Y.Z
+$ docker commit -m "comments" -a "AUTHOR NAMES" qresp_container_web_1 qrespcontainers/qresp:latest
 $ docker login
 $ docker push qrespcontainers/qresp
 ```
