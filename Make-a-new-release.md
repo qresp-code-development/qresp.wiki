@@ -23,9 +23,10 @@ $ twine upload dist/*
 ```bash 
 $ cd ..
 $ docker-compose build
-$ docker commit -m "comments" -a "NAME" qresp_container_web_1 qrespcontainer/qresp:X.Y.Z
+$ docker-compose up -d
+$ docker commit -m "comments" -a "AUTHORS NAME" qresp_container_web_1 qrespcontainers/qresp:X.Y.Z
 $ docker login
-$ docker push qrespcontainer/qresp
+$ docker push qrespcontainers/qresp
 ```
 - (Optionally) upload the new tar file of the new release to [Zenodo](https://zenodo.org/)
 - Update the documentation `qresp.org` 
