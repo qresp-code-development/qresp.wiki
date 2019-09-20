@@ -6,6 +6,7 @@ To release a new version of Qresp please adhere to the following steps
 - Update CHANGELOG.md
 - Update the version number in the file `web/setup.py`
 - Send a pull request `vX.Y.Z` -> `develop`
+- Send a pull request `develop` -> `master`
 - Create a new tag `vX.Y.Z`
 ```bash 
 $ git tag v1.0.0 commit-hash
