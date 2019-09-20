@@ -21,6 +21,8 @@ $ twine upload dist/*
 ```
 - Upload the new release to [Dockerhub](https://hub.docker.com/)
 ```bash 
+$ cd ..
+$ docker-compose build
 $ docker commit -m "comments" -a "NAME" qresp_container_web_1 qrespcontainer/qresp:X.Y.Z
 $ docker login
 $ docker push qrespcontainer/qresp
